@@ -150,7 +150,7 @@ services:
     profiles: [test]
 
   mealie:
-    image: ${TEST_MEALIE_IMAGE:-ghcr.io/mealie-recipes/mealie:v3.30.0}
+    image: ${TEST_MEALIE_IMAGE:-ghcr.io/mealie-recipes/mealie:v3.31.0}
     ports:
       - "127.0.0.1:${TEST_MEALIE_PORT:-9000}:9000"
     volumes:
